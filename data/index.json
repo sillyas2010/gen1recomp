@@ -1,0 +1,1570 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T09:52:42.966Z",
+  "count": 44,
+  "categories": [
+    "GAMEPLAY",
+    "CONTENT",
+    "BALANCE",
+    "ART",
+    "AUDIO",
+    "UI",
+    "QOL",
+    "TRANSLATION",
+    "TOTAL_CONVERSION",
+    "LIBRARY",
+    "TOOL",
+    "OTHER"
+  ],
+  "mods": [
+    {
+      "folder": "FAFF0x@advanced_box_system",
+      "id": "advanced_box_system",
+      "title": "Advanced Box System",
+      "author": "FAFF0x",
+      "version": "1.1.0",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Modernizes Bill's PC with instant box switching, direct party/box swaps, animated Pokemon row icons, and a rich selected-Pokemon stats/moves preview in Gen1 Modern UI.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@advanced_box_system/description.md",
+      "latest": {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "name": "1.1.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "advanced_box_system_v1.1.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/advanced_box_system_v1.1.0.zip",
+          "size": 9964
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0"
+    },
+    {
+      "folder": "FAFF0x@all_tm_shop",
+      "id": "all_tm_shop",
+      "title": "Universal Free TM Shop",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "OTHER"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds a dedicated free TM Shop to every Poke Mart. Clerks offer the normal shop or a separate catalogue containing all Generation I TMs at no cost.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@all_tm_shop/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "all_tm_shop_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/all_tm_shop_v1.0.0.zip",
+          "size": 6621
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "conflicts": [
+        "all_tm_hm_unlocker"
+      ]
+    },
+    {
+      "folder": "FAFF0x@area_dexnav",
+      "id": "area_dexnav",
+      "title": "Area DexNav",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Press SELECT in the overworld to encounter an uncaught Pokemon from the current area's real encounter table.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@area_dexnav/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "area_dexnav_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/area_dexnav_v1.0.0.zip",
+          "size": 5950
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@ashes_of_cinnabar",
+      "id": "ashes_of_cinnabar",
+      "title": "Ashes of Cinnabar",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A Quest System-compatible adventure unlocked after the Volcano Badge. Explore a burning laboratory beneath Pokemon Mansion, unlock security doors, recover secret files, survive an environmental timer and defeat a Ditto experiment that copies the player's party.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@ashes_of_cinnabar/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "ashes_of_cinnabar_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/ashes_of_cinnabar_v1.0.0.zip",
+          "size": 11369
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "dependencies": [
+        "quest_system"
+      ]
+    },
+    {
+      "folder": "FAFF0x@BATTLE_ART_VOXEL_FORK",
+      "id": "BATTLE_ART_VOXEL_FORK",
+      "title": "BATTLE ART VOXEL FORK",
+      "author": "FAFF0x",
+      "version": "1.8.0",
+      "categories": [
+        "ART"
+      ],
+      "repo": "https://github.com/absol89/DramaticShapeVoxelMod",
+      "summary": "A full 3D diorama overworld with staged battles, now including animated battle-front compatibility art for all 251 Gen 1+2 Pokemon. Johto fronts use the supplied Gen 5-style animations; missing Gen 2 backs fall through to the active game/content mod.",
+      "github": "absol89/DramaticShapeVoxelMod",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@BATTLE_ART_VOXEL_FORK/description.md",
+      "latest": {
+        "version": "1.8.0",
+        "tag": "v1.8.0",
+        "name": "1.8.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "BATTLE_ART_VOXEL_FORK-1.8.0_gen2.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/BATTLE_ART_VOXEL_FORK-1.8.0_gen2.zip",
+          "size": 23851156
+        }
+      },
+      "update_check": "ok",
+      "game_version": "0.0.0-dev || >=0.1.37 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@catch_helper",
+      "id": "catch_helper",
+      "title": "Catch Helper",
+      "author": "FAFF0x",
+      "version": "1.4.0",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Whole-number catch HUD with a name-anchored owned marker and corrected Ultra Ball progression.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@catch_helper/description.md",
+      "latest": {
+        "version": "1.4.0",
+        "tag": "v1.4.0",
+        "name": "1.4.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "catch_helper_v1.4.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/catch_helper_v1.4.0.zip",
+          "size": 7432
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@crystal_onix",
+      "id": "crystal_onix",
+      "title": "Crystal Onix: The Living Crystal",
+      "author": "FAFF0x",
+      "version": "1.0.8",
+      "categories": [
+        "CONTENT"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds Crystal Onix as a Rock/Ice Onix variant shown as #95C directly beneath #095 ONIX in both the stock Pokédex and Pokédex Plus (when installed), with a fully integrated quest and perfect-DV/max-Stat-EXP reward.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@crystal_onix/description.md",
+      "latest": {
+        "version": "1.0.8",
+        "tag": "v1.0.8",
+        "name": "1.0.8",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "crystal_onix_v1.0.8.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/crystal_onix_v1.0.8.zip",
+          "size": 19904
+        }
+      },
+      "update_check": "ok",
+      "dependencies": [
+        "quest_system@>=1.0.3 <2.0.0"
+      ]
+    },
+    {
+      "folder": "FAFF0x@dv_ev_editor",
+      "id": "dv_ev_editor",
+      "title": "DV EV Editor",
+      "author": "FAFF0x",
+      "version": "1.0.1",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds an out-of-battle DV and Stat EXP editor to the Pokemon party submenu, with optional Gen1 Modern UI presentation.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@dv_ev_editor/description.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "dv_ev_editor_v1.0.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/dv_ev_editor_v1.0.1.zip",
+          "size": 7330
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0"
+    },
+    {
+      "folder": "FAFF0x@echoes_beyond_the_fog",
+      "id": "echoes_beyond_the_fog",
+      "title": "Echoes Beyond the Fog",
+      "author": "FAFF0x",
+      "version": "2.2.0",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A one-shot post-game lighthouse mystery inspired by the anime giant Dragonite episode, with nine handcrafted dungeon floors, visible interaction markers and optimized dormant quest logic.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@echoes_beyond_the_fog/description.md",
+      "latest": {
+        "version": "2.2.0",
+        "tag": "v2.2.0",
+        "name": "2.2.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "echoes_beyond_the_fog_v2.2.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/echoes_beyond_the_fog_v2.2.0.zip",
+          "size": 318795
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "dependencies": [
+        "quest_system@>=1.0.5 <2.0.0"
+      ]
+    },
+    {
+      "folder": "FAFF0x@eevee_three_stones",
+      "id": "eevee_three_stones",
+      "title": "The Three-Stone Covenant",
+      "author": "FAFF0x",
+      "version": "1.0.2",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A quest unlocked after any three Gym Badges with robust save detection, three elemental trials and all three Eevee evolutions as rewards.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@eevee_three_stones/description.md",
+      "latest": {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "name": "1.0.2",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "eevee_three_stones_v1.0.2.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/eevee_three_stones_v1.0.2.zip",
+          "size": 11728
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@exp_share_modes",
+      "id": "exp_share_modes",
+      "title": "EXP Share Modes",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds selectable Off, Classic Even Split, and Modern Progressive EXP sharing modes.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@exp_share_modes/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "exp_share_modes_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/exp_share_modes_v1.0.0.zip",
+          "size": 5695
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@free_master_ball",
+      "id": "free_master_ball",
+      "title": "Free Master Ball",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds Master Ball to every Poké Mart and sets its buy price to 0.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@free_master_ball/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "free_master_ball_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/free_master_ball_v1.0.0.zip",
+          "size": 2491
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0"
+    },
+    {
+      "folder": "FAFF0x@free_rare_candy",
+      "id": "free_rare_candy",
+      "title": "FREE RARE CANDY",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds RARE CANDY to every standard Poké Mart and makes it completely free.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@free_rare_candy/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "free_rare_candy_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/free_rare_candy_v1.0.0.zip",
+          "size": 2921
+        }
+      },
+      "update_check": "ok",
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@guaranteed_catch",
+      "id": "guaranteed_catch",
+      "title": "Guaranteed Catch",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Makes every registered Poke Ball catch successfully, regardless of HP, status or species catch rate.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@guaranteed_catch/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "guaranteed_catch_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/guaranteed_catch_v1.0.0.zip",
+          "size": 3362
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@hm_anywhere",
+      "id": "hm_anywhere",
+      "title": "HM Anywhere",
+      "author": "FAFF0x",
+      "version": "1.1.0",
+      "categories": [
+        "OTHER"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Use owned HMs without teaching them: contextual CUT/SURF/STRENGTH plus a Start-menu HM submenu for FLASH and FLY.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@hm_anywhere/description.md",
+      "latest": {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "name": "1.1.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "hm_anywhere_v1.1.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/hm_anywhere_v1.1.0.zip",
+          "size": 6093
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@item_shortcut",
+      "id": "item_shortcut",
+      "title": "Item Shortcut",
+      "author": "FAFF0x",
+      "version": "1.4.0",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Assign five Bag shortcuts, use one FAST item instantly, and remap any keyboard or controller input by pressing it.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@item_shortcut/description.md",
+      "latest": {
+        "version": "1.4.0",
+        "tag": "v1.4.0",
+        "name": "1.4.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "item_shortcut_v1.4.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/item_shortcut_v1.4.0.zip",
+          "size": 15606
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@kanto_achievements",
+      "id": "kanto_achievements",
+      "title": "Kanto Achievements",
+      "author": "FAFF0x",
+      "version": "1.0.6",
+      "categories": [
+        "OTHER"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds 100 obtainable achievements with search/filter navigation, detail pages, unlock notifications, and optional Gen1 Modern UI presentation support.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@kanto_achievements/description.md",
+      "latest": {
+        "version": "1.0.6",
+        "tag": "v1.0.6",
+        "name": "1.0.6",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "kanto_achievements_v1.0.6.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/kanto_achievements_v1.0.6.zip",
+          "size": 33019
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@mew_mirage",
+      "id": "mew_mirage",
+      "title": "The Mirage of Mew",
+      "author": "FAFF0x",
+      "version": "1.0.1",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A post-Earth Badge adventure through Pokemon Mansion, Pokemon Tower, Viridian Forest and Seafoam Islands to encounter and catch Mew.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@mew_mirage/description.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "mew_mirage_v1.0.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/mew_mirage_v1.0.1.zip",
+          "size": 8611
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@modern_bag",
+      "id": "modern_bag",
+      "title": "Modern Bag",
+      "author": "FAFF0x",
+      "version": "1.5.2",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Modern inventory pockets with Favorites, pinned items, unlimited capacity, touch-friendly keyboard search, TM/HM tools, and optional Gen1 Modern UI presentation.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@modern_bag/description.md",
+      "latest": {
+        "version": "1.5.2",
+        "tag": "v1.5.2",
+        "name": "1.5.2",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "modern_bag_v1.5.2.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/modern_bag_v1.5.2.zip",
+          "size": 23572
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@modern_ui_icon_fix",
+      "id": "modern_ui_icon_fix",
+      "title": "Modern UI Icon Fix",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Runtime compatibility patch for Gen1 Modern UI 0.8.x: preserves full-color authored Pokemon icons and exposes them in stock Pokedex rows without modifying the original Modern UI mod.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@modern_ui_icon_fix/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "modern_ui_fix_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/modern_ui_fix_v1.0.0.zip",
+          "size": 4090
+        }
+      },
+      "update_check": "ok",
+      "affects_link": false,
+      "dependencies": [
+        "gen1_modern_ui@>=0.8.1 <0.9.0"
+      ]
+    },
+    {
+      "folder": "FAFF0x@move_inspector",
+      "id": "move_inspector",
+      "title": "Move Inspector",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Shows type, PP, power, accuracy, effectiveness and STAB for the highlighted battle move. Works with classic and wide battle layouts.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@move_inspector/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "move_inspector_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/move_inspector_v1.0.0.zip",
+          "size": 5333
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@move_learn_stats",
+      "id": "move_learn_stats",
+      "title": "Move Learn Stats",
+      "author": "FAFF0x",
+      "version": "1.0.2",
+      "categories": [
+        "OTHER"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Shows POWER and maximum PP while choosing a move to forget, with Gen1 Modern UI support and compatibility with Crystal 251 / other MoveLearnMenu decorators.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@move_learn_stats/description.md",
+      "latest": {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "name": "1.0.2",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "move_learn_stats_v1.0.2.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/move_learn_stats_v1.0.2.zip",
+          "size": 8863
+        }
+      },
+      "update_check": "ok",
+      "game_version": "0.0.0-dev || >=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@moves_manager",
+      "id": "moves_manager",
+      "title": "Moves Manager",
+      "author": "FAFF0x",
+      "version": "1.0.1",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds a MOVES page to the Pokemon party submenu with move details, memory, reordering, legal replacement, and optional Gen1 Modern UI presentation.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@moves_manager/description.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "moves_manager_v1.0.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/moves_manager_v1.0.1.zip",
+          "size": 13415
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0"
+    },
+    {
+      "folder": "FAFF0x@new_game_plus",
+      "id": "new_game_plus",
+      "title": "New Game Plus",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Post-League New Game Plus with stronger trainers and wild Pokemon, Gym Leader rematches, optional bosses, rewards, and repeatable difficulty cycles.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@new_game_plus/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "new_game_plus_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/new_game_plus_v1.0.0.zip",
+          "size": 7901
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@new_icons",
+      "id": "new_icons",
+      "title": "NEW ICONS",
+      "author": "FAFF0x",
+      "version": "1.1.1",
+      "categories": [
+        "ART"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Replaces all 251 Gen 1 and Gen 2 party/menu Pokemon icons with the supplied full-color two-frame animated icon set, including compatibility with Crystal 251 and other content overhauls that register their own species icons.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@new_icons/description.md",
+      "latest": {
+        "version": "1.1.1",
+        "tag": "v1.1.1",
+        "name": "1.1.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "new_icons_v1.1.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/new_icons_v1.1.1.zip",
+          "size": 420335
+        }
+      },
+      "update_check": "ok",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@new_item_icons",
+      "id": "new_item_icons",
+      "title": "NEW ITEM ICONS",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds full-color item sprites to Bag, Shop and PC item lists. TM/HM artwork is selected dynamically from the taught move's type.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@new_item_icons/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "new_item_icons_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/new_item_icons_v1.0.0.zip",
+          "size": 46352
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.51 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@new_sprites",
+      "id": "new_sprites",
+      "title": "NEW SPRITES",
+      "author": "FAFF0x",
+      "version": "1.1.0",
+      "categories": [
+        "ART"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Replaces large Pokemon preview artwork with full-color animated sprites for all 251 Gen 1 and Gen 2 Pokemon. Gen 1 retains front/back animation; Gen 2 uses the supplied animated front sprites and falls through to the active content mod for back sprites.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@new_sprites/description.md",
+      "latest": {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "name": "1.1.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "new_sprites_v1.1.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/new_sprites_v1.1.0.zip",
+          "size": 18412705
+        }
+      },
+      "update_check": "ok",
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@nickname_changer",
+      "id": "nickname_changer",
+      "title": "Nickname Changer",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds a RENAME option to the Pokémon party submenu so any party Pokémon can be nicknamed directly from the menu.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@nickname_changer/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "nickname_changer_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/nickname_changer_v1.0.0.zip",
+          "size": 2860
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.75 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@performance_monitor",
+      "id": "performance_monitor",
+      "title": "Performance Monitor",
+      "author": "FAFF0x",
+      "version": "1.3.0",
+      "categories": [
+        "TOOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Advanced FPS/per-mod fluidity profiler with automatic JSON/TXT diagnostic exports for Gen1Recomp.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@performance_monitor/description.md",
+      "latest": {
+        "version": "1.3.0",
+        "tag": "v1.3.0",
+        "name": "1.3.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "performance_monitor_v1.3.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/performance_monitor_v1.3.0.zip",
+          "size": 17209
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.51 <2.0.0",
+      "permissions": [
+        "engine_internals",
+        "filesystem"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@poachers_in_the_safari_zone",
+      "id": "poachers_in_the_safari_zone",
+      "title": "Poachers in the Safari Zone",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A Quest System-compatible Safari Zone operation unlocked after the Soul Badge. Track illegal poachers with a temporary team of rescued Safari Pokemon, evade patrols, survive traps and choose a perfect rare Pokemon reward.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@poachers_in_the_safari_zone/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "poachers_in_the_safari_zone_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/poachers_in_the_safari_zone_v1.0.0.zip",
+          "size": 10454
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "dependencies": [
+        "quest_system"
+      ]
+    },
+    {
+      "folder": "FAFF0x@pokedex_plus",
+      "id": "pokedex_plus",
+      "title": "Pokédex Plus",
+      "author": "FAFF0x",
+      "version": "1.3.4",
+      "categories": [
+        "UI",
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Enhances the Pokédex with search, stats, habitats, evolutions, moves, regional-style shared-number variants, and pokemon.icon rows compatible with the original Modern UI 0.8.x via Modern UI Icon Fix.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@pokedex_plus/description.md",
+      "latest": {
+        "version": "1.3.4",
+        "tag": "v1.3.4",
+        "name": "1.3.4",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "pokedex_plus_v1.3.4.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/pokedex_plus_v1.3.4.zip",
+          "size": 21088
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@quest_system",
+      "id": "quest_system",
+      "title": "Quest System",
+      "author": "FAFF0x",
+      "version": "1.0.5",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A reusable, performance-optimized quest journal with objectives, rewards, persistent tracking, cached NPC indicators and optional Gen1 Modern UI presentation.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@quest_system/description.md",
+      "latest": {
+        "version": "1.0.5",
+        "tag": "v1.0.5",
+        "name": "1.0.5",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "quest_system_v1.0.5.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/quest_system_v1.0.5.zip",
+          "size": 15197
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@repel_reuse_prompt",
+      "id": "repel_reuse_prompt",
+      "title": "Repel Reuse Prompt",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Asks whether to use another Repel when the current Repel wears off.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@repel_reuse_prompt/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "repel_reuse_prompt_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/repel_reuse_prompt_v1.0.0.zip",
+          "size": 4890
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@reusable_machines",
+      "id": "reusable_machines",
+      "title": "Reusable Machines",
+      "author": "FAFF0x",
+      "version": "1.0.1",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Makes TMs reusable, forces HM moves to be forgettable in the normal move-learning menu, and displays each TM/HM move name directly in the Bag.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@reusable_machines/description.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "reusable_machines_v1.0.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/reusable_machines_v1.0.1.zip",
+          "size": 11441
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@rocket_gym_ambushes",
+      "id": "rocket_gym_ambushes",
+      "title": "Rocket Gym Ambushes",
+      "author": "FAFF0x",
+      "version": "1.0.1",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "After each Gym badge, a vanilla Team Rocket trainer appears near the Gym. Defeat them and recruit one Pokemon from their team.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@rocket_gym_ambushes/description.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "rocket_gym_ambushes_v1.0.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/rocket_gym_ambushes_v1.0.1.zip",
+          "size": 8140
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@summon",
+      "id": "summon",
+      "title": "Summon",
+      "author": "FAFF0x",
+      "version": "1.0.2",
+      "categories": [
+        "QOL"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Adds SUMMON to the Start menu with a true Modern UI numeric keypad and wild encounters.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@summon/description.md",
+      "latest": {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "name": "1.0.2",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "summon_v1.0.2.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/summon_v1.0.2.zip",
+          "size": 7142
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@team_rocket_returns",
+      "id": "team_rocket_returns",
+      "title": "Team Rocket Returns",
+      "author": "FAFF0x",
+      "version": "1.0.1",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A multi-city post-Giovanni Team Rocket quest with investigations, scaled battles, a hidden laboratory and a Rocket Case menu entry that disappears after completion.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@team_rocket_returns/description.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "team_rocket_returns_v1.0.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/team_rocket_returns_v1.0.1.zip",
+          "size": 10124
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false
+    },
+    {
+      "folder": "FAFF0x@the_abandoned_cabin",
+      "id": "the_abandoned_cabin",
+      "title": "The Abandoned Cabin",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A Quest System-compatible adventure unlocked after the Thunder Badge. Follow a sailor's report to an abandoned Route 11 cabin, solve a generator puzzle, defeat a maximum-stat Magneton experiment and rescue a perfect Electabuzz.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@the_abandoned_cabin/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "the_abandoned_cabin_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/the_abandoned_cabin_v1.0.0.zip",
+          "size": 8777
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "dependencies": [
+        "quest_system"
+      ]
+    },
+    {
+      "folder": "FAFF0x@the_black_flower",
+      "id": "the_black_flower",
+      "title": "The Black Flower",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A Quest System-compatible adventure unlocked after the Rainbow Badge. Help Erika explore a corrupted secret garden, survive black spores, defeat possessed Grass Pokemon and destroy the Black Flower's Victreebel guardian.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@the_black_flower/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "the_black_flower_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/the_black_flower_v1.0.0.zip",
+          "size": 8859
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "dependencies": [
+        "quest_system"
+      ]
+    },
+    {
+      "folder": "FAFF0x@the_empty_throne",
+      "id": "the_empty_throne",
+      "title": "The Empty Throne",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A Quest System-compatible final Rocket adventure unlocked after the Earth Badge. Descend beneath Viridian Gym, survive an elite succession gauntlet, make consequential moral choices and defeat Commander Vesper's full high-level team.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@the_empty_throne/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "the_empty_throne_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/the_empty_throne_v1.0.0.zip",
+          "size": 11177
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "dependencies": [
+        "quest_system"
+      ]
+    },
+    {
+      "folder": "FAFF0x@the_sixth_bell",
+      "id": "the_sixth_bell",
+      "title": "The Sixth Bell",
+      "author": "FAFF0x",
+      "version": "1.1.4",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A Quest System-compatible horror mission unlocked after earning six Badges. Includes persistent completion recovery, conflict-safe Lavender Town interaction, Gengar reward, and zero-overhead palette handling while inactive or completed.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@the_sixth_bell/description.md",
+      "latest": {
+        "version": "1.1.4",
+        "tag": "v1.1.4",
+        "name": "1.1.4",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "the_sixth_bell_v1.1.4.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/the_sixth_bell_v1.1.4.zip",
+          "size": 9623
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "affects_link": false,
+      "dependencies": [
+        "quest_system"
+      ]
+    },
+    {
+      "folder": "FAFF0x@the_stolen_fossil",
+      "id": "the_stolen_fossil",
+      "title": "The Stolen Fossil",
+      "author": "FAFF0x",
+      "version": "1.0.1",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A Quest System-compatible investigation unlocked after the Boulder Badge. Accept it from Pewter Museum's accessible front-desk guide, track thieves into Mt. Moon and choose Omanyte or Kabuto.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@the_stolen_fossil/description.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "the_stolen_fossil_v1.0.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/the_stolen_fossil_v1.0.1.zip",
+          "size": 8064
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "dependencies": [
+        "quest_system"
+      ]
+    },
+    {
+      "folder": "FAFF0x@trade_evolution_fix",
+      "id": "trade_evolution_fix",
+      "title": "Trade Evolution Fix",
+      "author": "FAFF0x",
+      "version": "1.0.0",
+      "categories": [
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "Converts the four Generation I trade evolutions into level evolutions at level 40.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@trade_evolution_fix/description.md",
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "name": "1.0.0",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "trade_evolution_fix_v1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/trade_evolution_fix_v1.0.0.zip",
+          "size": 3036
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.0.0-0 <2.0.0"
+    },
+    {
+      "folder": "FAFF0x@whispers_beneath_cerulean",
+      "id": "whispers_beneath_cerulean",
+      "title": "Whispers Beneath Cerulean",
+      "author": "FAFF0x",
+      "version": "1.0.1",
+      "categories": [
+        "CONTENT",
+        "GAMEPLAY"
+      ],
+      "repo": "https://github.com/FAFF0x/gen1recomp",
+      "summary": "A Quest System-compatible adventure unlocked after the Cascade Badge. Explore a custom canal dungeon beneath Cerulean, activate three valves, defeat contaminated Water Pokemon and rescue a Starmie with maximum DVs and EVs.",
+      "github": "FAFF0x/gen1recomp",
+      "api": 2,
+      "profile": "content",
+      "thumbnail": null,
+      "description_url": "data/mods/FAFF0x@whispers_beneath_cerulean/description.md",
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "name": "1.0.1",
+        "prerelease": false,
+        "published_at": "2026-08-13T09:46:43Z",
+        "zip": {
+          "name": "whispers_beneath_cerulean_v1.0.1.zip",
+          "url": "https://raw.githubusercontent.com/FAFF0x/gen1recomp/main/whispers_beneath_cerulean_v1.0.1.zip",
+          "size": 8462
+        }
+      },
+      "update_check": "ok",
+      "game_version": ">=0.1.38 <2.0.0",
+      "permissions": [
+        "engine_internals"
+      ],
+      "affects_link": false,
+      "dependencies": [
+        "quest_system"
+      ]
+    }
+  ]
+}
